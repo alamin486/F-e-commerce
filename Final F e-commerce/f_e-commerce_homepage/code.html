@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Spline+Sans:wght@400;500;700;800" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<title>F e-commerce</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+        :root {
+            --primary-color: #38e07b;
+            --secondary-color: #28a058;
+            --background-color: #111111;
+            --surface-color: #1a1a1a;
+            --text-primary: #e0e0e0;
+            --text-secondary: #a0a0a0;
+            --accent-color: #4ade80;
+        }
+        body {
+            font-family: 'Spline Sans', sans-serif;
+            background-color: var(--background-color);
+            color: var(--text-primary);
+        }
+        .icon-button {
+            @apply text-[var(--text-secondary)] hover:text-[var(--primary-color)] transition-colors duration-200 ease-in-out p-2 rounded-full;
+        }
+        .gradient-bg {
+            background-image: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+        }
+        .card {
+            @apply bg-[var(--surface-color)] border border-gray-800 rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-1 transition-all duration-300;
+        }
+    </style>
+</head>
+<body class="bg-[var(--background-color)] text-[var(--text-primary)]">
+<div class="relative flex size-full min-h-screen flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="sticky top-0 z-50 bg-[var(--background-color)]/80 backdrop-blur-sm">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-800 py-4">
+<div class="flex items-center gap-4">
+<div class="size-8 text-[var(--primary-color)]">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M39.475 21.6262C40.358 21.4363 40.6863 21.5589 40.7581 21.5934C40.7876 21.655 40.8547 21.857 40.8082 22.3336C40.7408 23.0255 40.4502 24.0046 39.8572 25.2301C38.6799 27.6631 36.5085 30.6631 33.5858 33.5858C30.6631 36.5085 27.6632 38.6799 25.2301 39.8572C24.0046 40.4502 23.0255 40.7407 22.3336 40.8082C21.8571 40.8547 21.6551 40.7875 21.5934 40.7581C21.5589 40.6863 21.4363 40.358 21.6262 39.475C21.8562 38.4054 22.4689 36.9657 23.5038 35.2817C24.7575 33.2417 26.5497 30.9744 28.7621 28.762C30.9744 26.5497 33.2417 24.7574 35.2817 23.5037C36.9657 22.4689 38.4054 21.8562 39.475 21.6262ZM4.41189 29.2403L18.7597 43.5881C19.8813 44.7097 21.4027 44.9179 22.7217 44.7893C24.0585 44.659 25.5148 44.1631 26.9723 43.4579C29.9052 42.0387 33.2618 39.5667 36.4142 36.4142C39.5667 33.2618 42.0387 29.9052 43.4579 26.9723C44.1631 25.5148 44.659 24.0585 44.7893 22.7217C44.9179 21.4027 44.7097 19.8813 43.5881 18.7597L29.2403 4.41187C27.8527 3.02428 25.8765 3.02573 24.2861 3.36776C22.6081 3.72863 20.7334 4.58419 18.8396 5.74801C16.4978 7.18716 13.9881 9.18353 11.5858 11.5858C9.18354 13.988 7.18717 16.4978 5.74802 18.8396C4.58421 20.7334 3.72865 22.6081 3.36778 24.2861C3.02574 25.8765 3.02429 27.8527 4.41189 29.2403Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-2xl font-bold">F e-commerce</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8 text-sm font-medium">
+<a class="text-[var(--text-primary)] hover:text-[var(--primary-color)] transition-colors duration-200" href="#">Shop</a>
+<a class="text-[var(--text-primary)] hover:text-[var(--primary-color)] transition-colors duration-200" href="#">About</a>
+<a class="text-[var(--text-primary)] hover:text-[var(--primary-color)] transition-colors duration-200" href="#">Contact</a>
+</nav>
+<div class="flex items-center gap-2">
+<button class="icon-button bg-gray-800 hidden sm:block">
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"></path>
+</svg>
+</button>
+<button class="icon-button bg-gray-800 hidden sm:block">
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M230.92,212c-15.23-26.33-38.7-45.21-66.09-54.16a72,72,0,1,0-73.66,0C63.78,166.78,40.31,185.66,25.08,212a8,8,0,1,0,13.85,8c18.84-32.56,52.14-52,89.07-52s70.23,19.44,89.07,52a8,8,0,1,0,13.85-8ZM72,96a56,56,0,1,1,56,56A56.06,56.06,0,0,1,72,96Z"></path>
+</svg>
+</button>
+<button class="icon-button bg-gray-800">
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,160H40V56H216V200ZM176,88a48,48,0,0,1-96,0,8,8,0,0,1,16,0,32,32,0,0,0,64,0,8,8,0,0,1,16,0Z"></path>
+</svg>
+</button>
+</div>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+<section class="mb-20">
+<div class="card p-8 flex flex-col md:flex-row items-center gap-8">
+<div class="md:w-1/2">
+<div class="relative aspect-video rounded-2xl overflow-hidden shadow-2xl">
+<img alt="Live Shopping" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuACLZMdYgfrI2oEWsUkAJHRt0FAhHywp771eaqchKl6q5pJF7XfiGjN60zKOb8OTTchzdvo2OPr44DuuyAQ4mj7foUIilZ6e91aN4r6odJF-KEUL2OCDvvoRA4_Q8AVlC51isyJfV17xWc2tm45KSFCauVcLJdaUZI2bQDtfHXw4WkOuWEinkUX4bkDqYId7_qit56kUFhAswOGpdUQPvcNVqR1lmqPBg925rJgOBj4jzDpqvC3AubYHdNXyS2FB-GIcbVjGDtYIjo"/>
+<div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+<button class="gradient-bg text-white px-8 py-3 rounded-full hover:opacity-90 transition-opacity duration-200 ease-in-out focus:outline-none focus:ring-2 focus:ring-[var(--primary-color)] focus:ring-opacity-50 font-bold text-lg shadow-lg">Join Live Now</button>
+</div>
+</div>
+</div>
+<div class="md:w-1/2">
+<h2 class="text-3xl font-bold text-[var(--text-primary)] mb-4">Live Shopping Experience</h2>
+<p class="text-[var(--text-secondary)] leading-relaxed">
+                                Don't miss our live product demos and exclusive deals! Join our hosts as they showcase the latest arrivals, answer your questions in real-time, and offer special discounts available only to our live audience. It's the most exciting way to shop!
+                            </p>
+</div>
+</div>
+</section>
+<section class="mb-20">
+<h2 class="text-3xl font-bold text-[var(--text-primary)] mb-8 text-center">Quick Order &amp; Contact</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<a class="group flex items-center gap-4 bg-[var(--surface-color)] p-6 shadow-lg rounded-xl border border-gray-800 hover:border-[var(--primary-color)] hover:-translate-y-1 transition-all duration-300" href="#">
+<div class="text-[var(--primary-color)] text-3xl">
+<svg height="1em" viewBox="0 0 24 24" width="1em" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 2C6.48 2 2 6.48 2 12c0 3.53 1.82 6.62 4.51 8.34C6.58 20.42 6.75 20.5 7 20.5c.22 0 .44-.07.63-.22c.39-.3.46-.82.16-1.21c-1.3-1.68-2.12-3.7-2.12-5.9c0-4.01 3.05-7.42 6.96-7.91a.75.75 0 0 1 .79.79v3.38c0 .28.23.5.5.5s.5-.22.5-.5V8.2c0-2.39-1.95-4.34-4.34-4.34c-2.4 0-4.35 1.95-4.35 4.35c0 2.01 1.38 3.73 3.27 4.22a.75.75 0 0 1 .58.88c-.11.41-.53.64-.93.54C8.38 12.8 7 10.95 7 8.87c0-2.76 2.24-5 5-5s5 2.24 5 5c0 2.07-1.29 3.86-3.11 4.72a.75.75 0 0 1-.92-.52c-.15-.41.17-.84.6-.94c1.84-.43 3.25-2.07 3.25-4.08c0-2.29-1.87-4.16-4.16-4.16S7.84 6.58 7.84 8.87c0 1.25.59 2.37 1.52 3.1a.75.75 0 0 1-1.2 1c-1.07-.86-1.78-2.14-1.78-3.56c0-2.76 2.24-5 5-5s5 2.24 5 5c0 2.4-1.72 4.39-4 4.88V12c0-.28-.22-.5-.5-.5s-.5.22-.5.5v3.63c0 2.4-1.72 4.39-4 4.88v-3.01a.75.75 0 0 1 1.5 0v3.01c2.28-.49 4-2.48 4-4.88V12c0-2.76-2.24-5-5-5s-5 2.24-5 5c0 1.38.56 2.63 1.48 3.52a.75.75 0 1 1-1.06 1.06C6.56 14.63 6 13.38 6 12c0-3.31 2.69-6 6-6s6 2.69 6 6c0 3.03-2.22 5.54-5.11 5.93A.75.75 0 0 1 12.25 18c-.35 0-.67-.24-.74-.59c-1.46-3.32.2-7.24 3.72-8.31C18.52 8.24 20.5 10.15 20.5 12.63c0 2.54-1.71 4.74-4.07 5.53A.75.75 0 0 1 15.75 19c.35 0 .67-.24.74-.59c2.81-1.03 4.84-3.79 4.84-7.04C21.33 7.54 17.09 3.5 12 3.5S2.67 7.54 2.67 12.37c0 2.46 1.21 4.7 3.2 6.2a.75.75 0 0 1-1.04 1.08C2.5 17.5 1.25 14.9 1.25 12C1.25 6.07 5.92 1.25 12 1.25S22.75 6.07 22.75 12c0 4.89-3.7 8.94-8.49 9.68a.75.75 0 1 1-.27-1.48c4.32-.67 7.76-4.32 7.76-8.2z" fill="currentColor"></path>
+</svg>
+</div>
+<h3 class="text-lg font-bold">Messenger</h3>
+</a >
+<a class="group flex items-center gap-4 bg-[var(--surface-color)] p-6 shadow-lg rounded-xl border border-gray-800 hover:border-[var(--primary-color)] hover:-translate-y-1 transition-all duration-300" href="#">
+<div class="text-[var(--primary-color)] text-3xl">
+<svg height="1em" viewBox="0 0 24 24" width="1em" xmlns="http://www.w3.org/2000/svg">
+<path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-8 9H8V9h4v2zm4-4H8V5h8v2z" fill="currentColor"></path>
+</svg>
+</div>
+<h3 class="text-lg font-bold">Website Chat</h3>
+</a>
+<a class="group flex items-center gap-4 bg-[var(--surface-color)] p-6 shadow-lg rounded-xl border border-gray-800 hover:border-[var(--primary-color)] hover:-translate-y-1 transition-all duration-300" href="#">
+<div class="text-[var(--primary-color)] text-3xl">
+<svg height="1em" viewBox="0 0 24 24" width="1em" xmlns="http://www.w3.org/2000/svg">    
+<path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.91-4.45 9.91-9.91c0-5.46-4.45-9.91-9.92-9.91zM12.04 3.5c4.61 0 8.35 3.75 8.35 8.36c0 4.62-3.74 8.36-8.35 8.36h-.01c-1.55 0-3.07-.42-4.4-1.23l-.31-.19l-3.26.86l.88-3.18l-.21-.33c-.88-1.38-1.36-2.97-1.36-4.66c0-4.61 3.75-8.36 8.36-8.36zm4.59 9.47c-.24-.12-1.45-.72-1.68-.8c-.23-.08-.39-.12-.56.12c-.17.24-.63.8-.78.96c-.14.17-.29.18-.54.06c-.24-.12-1.03-.38-1.96-1.21c-.73-.65-1.21-1.45-1.35-1.7c-.14-.24-.02-.37.1-.49c.11-.11.24-.29.37-.44c.12-.14.17-.24.25-.4c.08-.17.04-.31-.02-.43c-.06-.12-.56-1.34-.76-1.84c-.2-.48-.4-.42-.55-.42h-.48c-.17 0-.44.06-.68.31c-.24.24-.92.9-1.12 2.19c-.2 1.29.31 2.54.35 2.71c.04.17 1.48 2.45 3.6 3.39c.5.21.89.34 1.2.43c.53.15.96.13 1.31.08c.39-.06 1.15-.47 1.31-.91c.17-.44.17-.82.12-.92c-.05-.11-.17-.17-.42-.29z" fill="currentColor"></path>
+</svg>
+</div>
+<h3 class="text-lg font-bold">WhatsApp</h3>
+</a>
+<a class="group flex items-center gap-4 bg-[var(--surface-color)] p-6 shadow-lg rounded-xl border border-gray-800 hover:border-[var(--primary-color)] hover:-translate-y-1 transition-all duration-300" href="#">
+<div class="text-[var(--primary-color)] text-3xl">
+<svg height="1em" viewBox="0 0 16 16" width="1em" xmlns="http://www.w3.org/2000/svg">
+<path d="M8 0a8 8 0 1 0 8 8a8 8 0 0 0-8-8zm2.75 8.75h-1.5v3.5h-2.5v-3.5H5.25V6.5h1.5V5.25c0-.85.39-2.25 2.25-2.25H10.5v2H9.25a.5.5 0 0 0-.5.5V6.5h1.75z" fill="currentColor"></path>
+</svg>
+</div>
+<h3 class="text-lg font-bold">Facebook Post</h3>
+</a>
+</div>
+</section>
+<section class="mb-20">
+<div class="flex min-h-[500px] flex-col gap-8 rounded-3xl bg-cover bg-center bg-no-repeat items-center justify-center p-8 text-center" style='background-image: linear-gradient(rgba(17, 17, 17, 0.7) 0%, rgba(17, 17, 17, 0.9) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuAkL7WW7kHOCHtVFrFjnkhdnwOwbfEt88t47pdQh_v6hhsd2pFYiSy7yxXxUdqlYkd8R1A4tIaMxBHrubp1SvE1SMAdoRX39yeUZHRnETyw5RPBeE1C4B-gBglpEGJPBmvADlM8HVVynNg1fik9pWOl0JuDStGLhIMmRb_fwM5uhZ9xB54FavVltauHzrQdTZ1wzR_KX4fYLy9vRR_QhP-PJe0T7PTjd353mcGKvhx0UPkLLJNcjkKleIBvkw8DwDVA8CTfRhwedEM");'>
+<h1 class="text-6xl font-extrabold text-white leading-tight">Your Ultimate Shopping Destination</h1>
+<p class="text-lg text-gray-300 leading-relaxed max-w-2xl">Discover convenience and quality. Shop the latest trends and track your orders with ease.</p>
+<div class="flex flex-col sm:flex-row gap-4 mt-4">
+<button class="gradient-bg text-white px-8 py-3 rounded-full hover:opacity-90 transition-opacity duration-200 ease-in-out focus:outline-none focus:ring-2 focus:ring-[var(--primary-color)] focus:ring-opacity-50 font-bold text-lg shadow-lg">Shop Now</button>
+<button class="bg-[var(--surface-color)] text-[var(--text-primary)] px-8 py-3 rounded-full hover:bg-gray-700 transition-colors duration-200 ease-in-out focus:outline-none focus:ring-2 focus:ring-gray-500 focus:ring-opacity-50 font-bold text-lg border border-gray-700">Track Order</button>
+</div>
+</div>
+</section>
+
+<section class="mb-20">
+<h2 class="text-3xl font-bold text-[var(--text-primary)] mb-8 text-center">Upcoming Live Events</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="card p-6 flex flex-col items-center text-center">
+<img alt="Upcoming Live Event 1" class="w-full h-40 object-cover rounded-xl mb-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDayNwmhYdqWUw63zWSpfOdKDoPnRJW9qjVn6NPAKxEKfKJsZL1TlqJejPBwRIthkxAwa-AAhqS7sNlycYkYmheH0RZ1IqsWRrxONulUT2ShUP7ZvEaFfaG3h2oHZJ6n91nMXybAvemsBKfc9AVdIc_VJcciqRivR_UOdMWK-fR76JZxEG0ARrIn7w59UgOtKD1vc8TBNQdgYtTusvUqYWqxupAxb5zOPYAURDh4MHl7s8nIzjfSPt9JYNfja3-wFpjECYxFV_zHCQ">
+<h3 class="text-xl font-bold mb-2">Fashion Forward Friday</h3>
+<p class="text-[var(--text-secondary)] mb-4">August 23, 2024 - 8:00 PM</p>
+<div class="flex gap-2 text-2xl font-bold text-[var(--primary-color)] mb-4">
+<span>12d</span>:<span>04h</span>:<span>30m</span>:<span>15s</span>
+</div>
+<button class="bg-[var(--surface-color)] border border-gray-700 text-[var(--text-primary)] px-6 py-2 rounded-full hover:bg-gray-700 transition-colors duration-200">Set Reminder</button>
+</div>
+<div class="card p-6 flex flex-col items-center text-center">
+<img alt="Upcoming Live Event 2" class="w-full h-40 object-cover rounded-xl mb-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOYJzAG_GsDuufhDzwRAA13ESZVAef3z6kPZbdZxIXkvOxZ4ilpXJG2B5UK3WQVuuZQJP348NrPOgZose1SUPzohih5ctq2waK9ypoy47yMtdNw4Y5xvLj0K_btC4FC47zmDpooAUr3oerGZBHErc5zfHq1UrYikO6Xi2rv11IAoUO0DvnleYm0UBMZ4CsIT3xswQhe-YuqdBUmi-R4m9YqqS0GmlGWjpwk2HzLEIMPr37NudxIdf8mzoC0a_KYOG_hMuMYJgc76c">
+<h3 class="text-xl font-bold mb-2">Tech Tuesday</h3>
+<p class="text-[var(--text-secondary)] mb-4">August 27, 2024 - 7:00 PM</p>
+<div class="flex gap-2 text-2xl font-bold text-[var(--primary-color)] mb-4">
+<span>16d</span>:<span>03h</span>:<span>10m</span>:<span>05s</span>
+</div>
+<button class="bg-[var(--surface-color)] border border-gray-700 text-[var(--text-primary)] px-6 py-2 rounded-full hover:bg-gray-700 transition-colors duration-200">Set Reminder</button>
+</div>
+<div class="card p-6 flex flex-col items-center text-center">
+<img alt="Upcoming Live Event 3" class="w-full h-40 object-cover rounded-xl mb-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyMg5xghkDbcU3CI_5xXg30xy0gO2CkX8OB8ZVqO99KRwwiNNRYfrBtV9C1ioHcV66IknJrJnAMSJYF_whjWbiJ2X0uVaeRl1ypuJosuGVkETNP0AYbMgN1nM-c3BKyAkMZjRHbcgTTBVc_wHk3x5fc24jaBld0nawsUBzCuiYE7CZ5hWGteQagW-UFnLw4WMZoMhqYez2JxZOnSamaMIuOqvpq-0KExt8Tb8_BGFmRPqYvXob8KKhwydAfqgo_A_7oIwu3ZKu9J8">
+<h3 class="text-xl font-bold mb-2">Home Decor Hour</h3>
+<p class="text-[var(--text-secondary)] mb-4">August 30, 2024 - 6:00 PM</p>
+<div class="flex gap-2 text-2xl font-bold text-[var(--primary-color)] mb-4">
+<span>19d</span>:<span>02h</span>:<span>45m</span>:<span>50s</span>
+</div>
+<button class="bg-[var(--surface-color)] border border-gray-700 text-[var(--text-primary)] px-6 py-2 rounded-full hover:bg-gray-700 transition-colors duration-200">Set Reminder</button>
+</div>
+</div>
+</section>
+<section class="mb-20">
+<h2 class="text-3xl font-bold text-[var(--text-primary)] mb-8 text-center">Shop by Category</h2>
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+<div class="card p-6 text-center flex flex-col items-center justify-center">
+<img class="w-24 h-24 object-cover rounded-full mb-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkL7WW7kHOCHtVFrFjnkhdnwOwbfEt88t47pdQh_v6hhsd2pFYiSy7yxXxUdqlYkd8R1A4tIaMxBHrubp1SvE1SMAdoRX39yeUZHRnETyw5RPBeE1C4B-gBglpEGJPBmvADlM8HVVynNg1fik9pWOl0JuDStGLhIMmRb_fwM5uhZ9xB54FavVltauHzrQdTZ1wzR_KX4fYLy9vRR_QhP-PJe0T7PTjd353mcGKvhx0UPkLLJNcjkKleIBvkw8DwDVA8CTfRhwedEM"/>
+<h3 class="text-lg font-bold mb-2">Electronics</h3><button class="text-sm font-semibold text-[var(--primary-color)] hover:underline">Explore</button>
+</div>
+<div class="card p-6 text-center flex flex-col items-center justify-center">
+<img class="w-24 h-24 object-cover rounded-full mb-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkL7WW7kHOCHtVFrFjnkhdnwOwbfEt88t47pdQh_v6hhsd2pFYiSy7yxXxUdqlYkd8R1A4tIaMxBHrubp1SvE1SMAdoRX39yeUZHRnETyw5RPBeE1C4B-gBglpEGJPBmvADlM8HVVynNg1fik9pWOl0JuDStGLhIMmRb_fwM5uhZ9xB54FavVltauHzrQdTZ1wzR_KX4fYLy9vRR_QhP-PJe0T7PTjd353mcGKvhx0UPkLLJNcjkKleIBvkw8DwDVA8CTfRhwedEM"/>
+<h3 class="text-lg font-bold mb-2">Fashion</h3><button class="text-sm font-semibold text-[var(--primary-color)] hover:underline">Explore</button>
+</div>
+<div class="card p-6 text-center flex flex-col items-center justify-center">
+<img class="w-24 h-24 object-cover rounded-full mb-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkL7WW7kHOCHtVFrFjnkhdnwOwbfEt88t47pdQh_v6hhsd2pFYiSy7yxXxUdqlYkd8R1A4tIaMxBHrubp1SvE1SMAdoRX39yeUZHRnETyw5RPBeE1C4B-gBglpEGJPBmvADlM8HVVynNg1fik9pWOl0JuDStGLhIMmRb_fwM5uhZ9xB54FavVltauHzrQdTZ1wzR_KX4fYLy9vRR_QhP-PJe0T7PTjd353mcGKvhx0UPkLLJNcjkKleIBvkw8DwDVA8CTfRhwedEM"/>
+<h3 class="text-lg font-bold mb-2">Home Essentials</h3><button class="text-sm font-semibold text-[var(--primary-color)] hover:underline">Explore</button>
+</div>
+<div class="card p-6 text-center flex flex-col items-center justify-center">
+<img class="w-24 h-24 object-cover rounded-full mb-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkL7WW7kHOCHtVFrFjnkhdnwOwbfEt88t47pdQh_v6hhsd2pFYiSy7yxXxUdqlYkd8R1A4tIaMxBHrubp1SvE1SMAdoRX39yeUZHRnETyw5RPBeE1C4B-gBglpEGJPBmvADlM8HVVynNg1fik9pWOl0JuDStGLhIMmRb_fwM5uhZ9xB54FavVltauHzrQdTZ1wzR_KX4fYLy9vRR_QhP-PJe0T7PTjd353mcGKvhx0UPkLLJNcjkKleIBvkw8DwDVA8CTfRhwedEM"/>
+<h3 class="text-lg font-bold mb-2">Beauty</h3><button class="text-sm font-semibold text-[var(--primary-color)] hover:underline">Explore</button>
+</div>
+<div class="card p-6 text-center flex flex-col items-center justify-center">
+<img class="w-24 h-24 object-cover rounded-full mb-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkL7WW7kHOCHtVFrFjnkhdnwOwbfEt88t47pdQh_v6hhsd2pFYiSy7yxXxUdqlYkd8R1A4tIaMxBHrubp1SvE1SMAdoRX39yeUZHRnETyw5RPBeE1C4B-gBglpEGJPBmvADlM8HVVynNg1fik9pWOl0JuDStGLhIMmRb_fwM5uhZ9xB54FavVltauHzrQdTZ1wzR_KX4fYLy9vRR_QhP-PJe0T7PTjd353mcGKvhx0UPkLLJNcjkKleIBvkw8DwDVA8CTfRhwedEM"/>
+<h3 class="text-lg font-bold mb-2">Accessories</h3><button class="text-sm font-semibold text-[var(--primary-color)] hover:underline">Explore</button>
+</div>
+</div>
+</section>
+<section class="mb-20">
+<h2 class="text-3xl font-bold text-[var(--text-primary)] mb-8 text-center">How It Works</h2>
+<div class="relative">
+<div class="absolute left-1/2 top-10 bottom-10 w-0.5 bg-gray-700 hidden md:block"></div>
+<div class="flex flex-col md:flex-row justify-between items-center gap-12">
+<div class="flex items-center gap-6 w-full md:w-2/5">
+<div class="gradient-bg text-white w-16 h-16 rounded-full flex-shrink-0 flex items-center justify-center text-2xl font-bold">1</div>
+<div>
+<h3 class="text-xl font-bold">Place Order</h3>
+<p class="text-sm text-gray-400">Browse and add items to your cart.</p>
+</div>
+</div>
+<div class="flex items-center gap-6 w-full md:w-2/5 md:flex-row-reverse">
+<div class="gradient-bg text-white w-16 h-16 rounded-full flex-shrink-0 flex items-center justify-center text-2xl font-bold">2</div>
+<div class="md:text-right">
+<h3 class="text-xl font-bold">Confirm Order</h3>
+<p class="text-sm text-gray-400">Our team confirms your order details.</p>
+</div>
+</div>
+</div>
+<div class="flex flex-col md:flex-row justify-between items-center gap-12 mt-12">
+<div class="flex items-center gap-6 w-full md:w-2/5">
+<div class="gradient-bg text-white w-16 h-16 rounded-full flex-shrink-0 flex items-center justify-center text-2xl font-bold">3</div>
+<div>
+<h3 class="text-xl font-bold">Processing</h3>
+<p class="text-sm text-gray-400">We prepare and pack your items.</p>
+</div>
+</div>
+<div class="flex items-center gap-6 w-full md:w-2/5 md:flex-row-reverse">
+<div class="gradient-bg text-white w-16 h-16 rounded-full flex-shrink-0 flex items-center justify-center text-2xl font-bold">4</div>
+<div class="md:text-right">
+<h3 class="text-xl font-bold">Out for Delivery</h3>
+<p class="text-sm text-gray-400">Your package is on its way to you.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="mb-20">
+<h2 class="text-3xl font-bold text-[var(--text-primary)] mb-8 text-center">Featured Products</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="card overflow-hidden group">
+<div class="relative w-full aspect-square">
+<img alt="Elegant Timepiece" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDayNwmhYdqWUw63zWSpfOdKDoPnRJW9qjVn6NPAKxEKfKJsZL1TlqJejPBwRIthkxAwa-AAhqS7sNlycYkYmheH0RZ1IqsWRrxONulUT2ShUP7ZvEaFfaG3h2oHZJ6n91nMXybAvemsBKfc9AVdIc_VJcciqRivR_UOdMWK-fR76JZxEG0ARrIn7w59UgOtKD1vc8TBNQdgYtTusvUqYWqxupAxb5zOPYAURDh4MHl7s8nIzjfSPt9JYNfja3-wFpjECYxFV_zHCQ"/>
+<div class="absolute inset-0 bg-black/20 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<button class="bg-white/90 text-black px-6 py-2 rounded-full font-bold">Request Order</button>
+</div>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold">Elegant Timepiece</h3>
+<p class="text-[var(--text-secondary)] mt-2">A timeless accessory for any occasion.</p>
+</div>
+</div>
+<div class="card overflow-hidden group">
+<div class="relative w-full aspect-square">
+<img alt="Stylish Shades" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOYJzAG_GsDuufhDzwRAA13ESZVAef3z6kPZbdZxIXkvOxZ4ilpXJG2B5UK3WQVuuZQJP348NrPOgZose1SUPzohih5ctq2waK9ypoy47yMtdNw4Y5xvLj0K_btC4FC47zmDpooAUr3oerGZBHErc5zfHq1UrYikO6Xi2rv11IAoUO0DvnleYm0UBMZ4CsIT3xswQhe-YuqdBUmi-R4m9YqqS0GmlGWjpwk2HzLEIMPr37NudxIdf8mzoC0a_KYOG_hMuMYJgc76c"/>
+<div class="absolute inset-0 bg-black/20 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<button class="bg-white/90 text-black px-6 py-2 rounded-full font-bold">Add to Cart</button>
+</div>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold">Stylish Shades</h3>
+<p class="text-[var(--text-secondary)] mt-2">Protect your eyes in style.</p>
+</div>
+</div>
+<div class="card overflow-hidden group">
+<div class="relative w-full aspect-square">
+<img alt="Urban Backpack" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyMg5xghkDbcU3CI_5xXg30xy0gO2CkX8OB8ZVqO99KRwwiNNRYfrBtV9C1ioHcV66IknJrJnAMSJYF_whjWbiJ2X0uVaeRl1ypuJosuGVkETNP0AYbMgN1nM-c3BKyAkMZjRHbcgTTBVc_wHk3x5fc24jaBld0nawsUBzCuiYE7CZ5hWGteQagW-UFnLw4WMZoMhqYez2JxZOnSamaMIuOqvpq-0KExt8Tb8_BGFmRPqYvXob8KKhwydAfqgo_A_7oIwu3ZKu9J8"/>
+<div class="absolute inset-0 bg-black/20 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<button class="bg-white/90 text-black px-6 py-2 rounded-full font-bold">Add to Cart</button>
+</div>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold">Urban Backpack</h3>
+<p class="text-[var(--text-secondary)] mt-2">Carry your essentials with ease.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="mb-20">
+<h2 class="text-3xl font-bold text-[var(--text-primary)] mb-4 text-center">Direct Buy Products</h2>
+<div class="flex justify-center mb-8">
+<div class="flex items-center gap-2 bg-[var(--surface-color)] p-1 rounded-full border border-gray-800">
+<button class="px-4 py-2 text-sm font-medium text-[var(--text-primary)] rounded-full bg-[var(--primary-color)] text-black">All</button>
+<button class="px-4 py-2 text-sm font-medium text-[var(--text-secondary)] hover:text-[var(--text-primary)] rounded-full">Electronics</button>
+<button class="px-4 py-2 text-sm font-medium text-[var(--text-secondary)] hover:text-[var(--text-primary)] rounded-full">Fashion</button>
+<button class="px-4 py-2 text-sm font-medium text-[var(--text-secondary)] hover:text-[var(--text-primary)] rounded-full">Home</button>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+<div class="card overflow-hidden group">
+<div class="relative w-full aspect-square">
+<img alt="Elegant Timepiece" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDayNwmhYdqWUw63zWSpfOdKDoPnRJW9qjVn6NPAKxEKfKJsZL1TlqJejPBwRIthkxAwa-AAhqS7sNlycYkYmheH0RZ1IqsWRrxONulUT2ShUP7ZvEaFfaG3h2oHZJ6n91nMXybAvemsBKfc9AVdIc_VJcciqRivR_UOdMWK-fR76JZxEG0ARrIn7w59UgOtKD1vc8TBNQdgYtTusvUqYWqxupAxb5zOPYAURDh4MHl7s8nIzjfSPt9JYNfja3-wFpjECYxFV_zHCQ">
+</div>
+<div class="p-4">
+<h3 class="text-lg font-bold">Elegant Timepiece</h3>
+<p class="text-[var(--text-secondary)] mt-1 text-sm">A timeless accessory for any occasion.</p>
+<div class="flex items-center justify-between mt-4">
+<p class="text-xl font-bold text-[var(--primary-color)]">$199.99</p>
+<button class="bg-gradient-to-r from-purple-500 to-pink-500 text-white px-4 py-2 rounded-lg font-bold text-sm hover:opacity-90 transition-opacity">Buy Now</button>
+</div>
+</div>
+</div>
+<div class="card overflow-hidden group">
+<div class="relative w-full aspect-square">
+<img alt="Stylish Shades" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOYJzAG_GsDuufhDzwRAA13ESZVAef3z6kPZbdZxIXkvOxZ4ilpXJG2B5UK3WQVuuZQJP348NrPOgZose1SUPzohih5ctq2waK9ypoy47yMtdNw4Y5xvLj0K_btC4FC47zmDpooAUr3oerGZBHErc5zfHq1UrYikO6Xi2rv11IAoUO0DvnleYm0UBMZ4CsIT3xswQhe-YuqdBUmi-R4m9YqqS0GmlGWjpwk2HzLEIMPr37NudxIdf8mzoC0a_KYOG_hMuMYJgc76c">
+</div>
+<div class="p-4">
+<h3 class="text-lg font-bold">Stylish Shades</h3>
+<p class="text-[var(--text-secondary)] mt-1 text-sm">Protect your eyes in style.</p>
+<div class="flex items-center justify-between mt-4">
+<p class="text-xl font-bold text-[var(--primary-color)]">$79.99</p>
+<button class="bg-gradient-to-r from-blue-500 to-teal-500 text-white px-4 py-2 rounded-lg font-bold text-sm hover:opacity-90 transition-opacity">Buy Now</button>
+</div>
+</div>
+</div>
+<div class="card overflow-hidden group">
+<div class="relative w-full aspect-square">
+<img alt="Urban Backpack" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyMg5xghkDbcU3CI_5xXg30xy0gO2CkX8OB8ZVqO99KRwwiNNRYfrBtV9C1ioHcV66IknJrJnAMSJYF_whjWbiJ2X0uVaeRl1ypuJosuGVkETNP0AYbMgN1nM-c3BKyAkMZjRHbcgTTBVc_wHk3x5fc24jaBld0nawsUBzCuiYE7CZ5hWGteQagW-UFnLw4WMZoMhqYez2JxZOnSamaMIuOqvpq-0KExt8Tb8_BGFmRPqYvXob8KKhwydAfqgo_A_7oIwu3ZKu9J8">
+</div>
+<div class="p-4">
+<h3 class="text-lg font-bold">Urban Backpack</h3>
+<p class="text-[var(--text-secondary)] mt-1 text-sm">Carry your essentials with ease.</p>
+<div class="flex items-center justify-between mt-4">
+<p class="text-xl font-bold text-[var(--primary-color)]">$129.99</p>
+<button class="bg-gradient-to-r from-orange-500 to-yellow-500 text-white px-4 py-2 rounded-lg font-bold text-sm hover:opacity-90 transition-opacity">Buy Now</button>
+</div>
+</div>
+</div>
+<div class="card overflow-hidden group">
+<div class="relative w-full aspect-square">
+<img alt="Wireless Earbuds" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkL7WW7kHOCHtVFrFjnkhdnwOwbfEt88t47pdQh_v6hhsd2pFYiSy7yxXxUdqlYkd8R1A4tIaMxBHrubp1SvE1SMAdoRX39yeUZHRnETyw5RPBeE1C4B-gBglpEGJPBmvADlM8HVVynNg1fik9pWOl0JuDStGLhIMmRb_fwM5uhZ9xB54FavVltauHzrQdTZ1wzR_KX4fYLy9vRR_QhP-PJe0T7PTjd353mcGKvhx0UPkLLJNcjkKleIBvkw8DwDVA8CTfRhwedEM">
+</div>
+<div class="p-4">
+<h3 class="text-lg font-bold">Wireless Earbuds</h3>
+<p class="text-[var(--text-secondary)] mt-1 text-sm">Immersive sound, no strings attached.</p>
+<div class="flex items-center justify-between mt-4">
+<p class="text-xl font-bold text-[var(--primary-color)]">$99.99</p>
+<button class="bg-gradient-to-r from-green-500 to-lime-500 text-white px-4 py-2 rounded-lg font-bold text-sm hover:opacity-90 transition-opacity">Buy Now</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="mb-20">
+<div class="card p-8">
+<h2 class="text-3xl font-bold text-[var(--text-primary)] mb-4 text-center">Track Your Order</h2>
+<p class="text-[var(--text-secondary)] text-center mb-6 max-w-lg mx-auto">Enter your Order ID below to see the current status of your shipment and its estimated delivery date.</p>
+<form class="flex flex-col sm:flex-row gap-4 max-w-lg mx-auto">
+<input class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-full focus:ring-2 focus:ring-[var(--primary-color)] focus:border-[var(--primary-color)] transition-colors duration-200" placeholder="Enter your Order ID (e.g., F12345)" type="text"/>
+<button class="gradient-bg text-white px-8 py-3 rounded-full hover:opacity-90 transition-opacity duration-200 ease-in-out font-bold" type="submit">Track</button>
+</form>
+</div>
+</section>
+<section>
+<h2 class="text-3xl font-bold text-[var(--text-primary)] mb-8 text-center">What Our Customers Say</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="card p-6">
+<div class="flex items-center gap-4 mb-4">
+<img class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-12" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmfD-vXOP8qMD4V_h8Oap8NYb7NofbA41pKATKJ5YZI2TH8YFf1BOx99-hU5uT9KBJbW5CZbs3Hf3ohHEYZZSzn2z5sHoYaWzkQz9Z-kIThCZolGbWU06ja_5rWOTVDT1gLrFJITXfGYK3owtTshWN4h-Nuxzhy8Ma64rXR1w0ZLcmCzPoFjHB1payD3pvv9f0p8sEd_y5B-60vsqYH1OdzYLZiRZF5s6hLMZJIXdXuL35jlciCNKlKzbIIe6nQmqAhSeqOkUnVKY"/>
+<div>
+<p class="font-bold">Sophia Clark</p>
+<p class="text-sm text-[var(--text-secondary)]">2 weeks ago</p>
+</div>
+</div>
+<div class="flex gap-1 text-[var(--accent-color)] mb-4">
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M234.5,114.38l-45.1,39.36,13.51,58.6a16,16,0,0,1-23.84,17.34l-51.11-31-51,31a16,16,0,0,1-23.84-17.34L66.61,153.8,21.5,114.38a16,16,0,0,1,9.11-28.06l59.46-5.15,23.21-55.36a15.95,15.95,0,0,1,29.44,0h0L166,81.17l59.44,5.15a16,16,0,0,1,9.11,28.06Z"></path>
+</svg>
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M234.5,114.38l-45.1,39.36,13.51,58.6a16,16,0,0,1-23.84,17.34l-51.11-31-51,31a16,16,0,0,1-23.84-17.34L66.61,153.8,21.5,114.38a16,16,0,0,1,9.11-28.06l59.46-5.15,23.21-55.36a15.95,15.95,0,0,1,29.44,0h0L166,81.17l59.44,5.15a16,16,0,0,1,9.11,28.06Z"></path>
+</svg>
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M234.5,114.38l-45.1,39.36,13.51,58.6a16,16,0,0,1-23.84,17.34l-51.11-31-51,31a16,16,0,0,1-23.84-17.34L66.61,153.8,21.5,114.38a16,16,0,0,1,9.11-28.06l59.46-5.15,23.21-55.36a15.95,15.95,0,0,1,29.44,0h0L166,81.17l59.44,5.15a16,16,0,0,1,9.11,28.06Z"></path>
+</svg>
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M234.5,114.38l-45.1,39.36,13.51,58.6a16,16,0,0,1-23.84,17.34l-51.11-31-51,31a16,16,0,0,1-23.84-17.34L66.61,153.8,21.5,114.38a16,16,0,0,1,9.11-28.06l59.46-5.15,23.21-55.36a15.95,15.95,0,0,1,29.44,0h0L166,81.17l59.44,5.15a16,16,0,0,1,9.11,28.06Z"></path>
+</svg>
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M234.5,114.38l-45.1,39.36,13.51,58.6a16,16,0,0,1-23.84,17.34l-51.11-31-51,31a16,16,0,0,1-23.84-17.34L66.61,153.8,21.5,114.38a16,16,0,0,1,9.11-28.06l59.46-5.15,23.21-55.36a15.95,15.95,0,0,1,29.44,0h0L166,81.17l59.44,5.15a16,16,0,0,1,9.11,28.06Z"></path>
+</svg>
+</div>
+<p class="text-[var(--text-secondary)] leading-relaxed">"I love the quality and design of the products. The customer service is excellent and the delivery was fast. Highly recommend!"</p>
+</div>
+<div class="card p-6">
+<div class="flex items-center gap-4 mb-4">
+<img class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-12" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhlKO0ENc-aH3jcG3QiYVGJdFKDspS9XCqW-a8m-2GxYoyOcQZOkA_y-u8uwVury_a56VOuPw6l4ThoK2gaw6TTb-_fm8dzt69b2p0Fs_oWzETm3JPHDcPAIBlRzXk_dLDxorPHXKFxiyn_BD_W8NMiBmQIfx-23raDHMfDpvPT3fwvGmDnZrJbuE_UO1olnKwzVcypuj12eka775h8xy4SSyig6Gcp-ecFHxQ8i36aZaQV9KtjeEwYYevTRHAdknTS5zVuqgpkYk"/>
+<div>
+<p class="font-bold">Ethan Bennett</p>
+<p class="text-sm text-[var(--text-secondary)]">1 month ago</p>
+</div>
+</div>
+<div class="flex gap-1 text-[var(--accent-color)] mb-4">
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M234.5,114.38l-45.1,39.36,13.51,58.6a16,16,0,0,1-23.84,17.34l-51.11-31-51,31a16,16,0,0,1-23.84-17.34L66.61,153.8,21.5,114.38a16,16,0,0,1,9.11-28.06l59.46-5.15,23.21-55.36a15.95,15.95,0,0,1,29.44,0h0L166,81.17l59.44,5.15a16,16,0,0,1,9.11,28.06Z"></path>
+</svg>
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M234.5,114.38l-45.1,39.36,13.51,58.6a16,16,0,0,1-23.84,17.34l-51.11-31-51,31a16,16,0,0,1-23.84-17.34L66.61,153.8,21.5,114.38a16,16,0,0,1,9.11-28.06l59.46-5.15,23.21-55.36a15.95,15.95,0,0,1,29.44,0h0L166,81.17l59.44,5.15a16,16,0,0,1,9.11,28.06Z"></path>
+</svg>
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M234.5,114.38l-45.1,39.36,13.51,58.6a16,16,0,0,1-23.84,17.34l-51.11-31-51,31a16,16,0,0,1-23.84-17.34L66.61,153.8,21.5,114.38a16,16,0,0,1,9.11-28.06l59.46-5.15,23.21-55.36a15.95,15.95,0,0,1,29.44,0h0L166,81.17l59.44,5.15a16,16,0,0,1,9.11,28.06Z"></path>
+</svg>
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M234.5,114.38l-45.1,39.36,13.51,58.6a16,16,0,0,1-23.84,17.34l-51.11-31-51,31a16,16,0,0,1-23.84-17.34L66.61,153.8,21.5,114.38a16,16,0,0,1,9.11-28.06l59.46-5.15,23.21-55.36a15.95,15.95,0,0,1,29.44,0h0L166,81.17l59.44,5.15a16,16,0,0,1,9.11,28.06Z"></path>
+</svg>
+<svg class="text-gray-600" fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M239.2,97.29a16,16,0,0,0-13.81-11L166,81.17,142.72,25.81h0a15.95,15.95,0,0,0-29.44,0L90.07,81.17,30.61,86.32a16,16,0,0,0-9.11,28.06L66.61,153.8,53.09,212.34a16,16,0,0,0,23.84,17.34l51-31,51.11,31a16,16,0,0,0,23.84-17.34l-13.51-58.6,45.1-39.36A16,16,0,0,0,239.2,97.29Zm-15.22,5-45.1,39.36a16,16,0,0,0-5.08,15.71L187.35,216v0l-51.07-31a15.9,15.9,0,0,0-16.54,0l-51,31h0L82.2,157.4a16,16,0,0,0-5.08-15.71L32,102.35a.37.37,0,0,1,0-.09l59.44-5.14a16,16,0,0,0,13.35-9.75L128,32.08l23.2,55.29a16,16,0,0,0,13.35,9.75L224,102.26S224,102.32,224,102.33Z"></path>
+</svg>
+</div>
+<p class="text-[var(--text-secondary)] leading-relaxed">"Great selection of items and reasonable prices. The website is easy to navigate, and I found exactly what I was looking for."</p>
+</div>
+<div class="card p-6">
+<div class="flex items-center gap-4 mb-4">
+<img class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-12" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAObb8CcfK3GFyG1aJ6XgJttwS--QZoB3pK0nzgZPwvPDO0XoguIMKkj0kcycOwm-t1b-uUKUF3KEH3_JMKZXIjJZ9oiIJO_GE0SUcC5FZFpsy7gMvBjsjuEeBgxYC5zcoAxuisqJ58n43YWpwHFbuGVh2T2jlJyFi0WjK3zCvD8Dqrl5ogf06kHF_SZc1VU_ZMMhc1lZ5yTk_8mliVQakC50C3qFilI4U3NMcCFswIieYrKXJofGrXp3OgLpLbKdP1D0rF0SDUyuo"/>
+<div>
+<p class="font-bold">Olivia Hayes</p>
+<p class="text-sm text-[var(--text-secondary)]">2 months ago</p>
+</div>
+</div>
+<div class="flex gap-1 text-[var(--accent-color)] mb-4">
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M234.5,114.38l-45.1,39.36,13.51,58.6a16,16,0,0,1-23.84,17.34l-51.11-31-51,31a16,16,0,0,1-23.84-17.34L66.61,153.8,21.5,114.38a16,16,0,0,1,9.11-28.06l59.46-5.15,23.21-55.36a15.95,15.95,0,0,1,29.44,0h0L166,81.17l59.44,5.15a16,16,0,0,1,9.11,28.06Z"></path>
+</svg>
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M234.5,114.38l-45.1,39.36,13.51,58.6a16,16,0,0,1-23.84,17.34l-51.11-31-51,31a16,16,0,0,1-23.84-17.34L66.61,153.8,21.5,114.38a16,16,0,0,1,9.11-28.06l59.46-5.15,23.21-55.36a15.95,15.95,0,0,1,29.44,0h0L166,81.17l59.44,5.15a16,16,0,0,1,9.11,28.06Z"></path>
+</svg>
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M234.5,114.38l-45.1,39.36,13.51,58.6a16,16,0,0,1-23.84,17.34l-51.11-31-51,31a16,16,0,0,1-23.84-17.34L66.61,153.8,21.5,114.38a16,16,0,0,1,9.11-28.06l59.46-5.15,23.21-55.36a15.95,15.95,0,0,1,29.44,0h0L166,81.17l59.44,5.15a16,16,0,0,1,9.11,28.06Z"></path>
+</svg>
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M234.5,114.38l-45.1,39.36,13.51,58.6a16,16,0,0,1-23.84,17.34l-51.11-31-51,31a16,16,0,0,1-23.84-17.34L66.61,153.8,21.5,114.38a16,16,0,0,1,9.11-28.06l59.46-5.15,23.21-55.36a15.95,15.95,0,0,1,29.44,0h0L166,81.17l59.44,5.15a16,16,0,0,1,9.11,28.06Z"></path>
+</svg>
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M234.5,114.38l-45.1,39.36,13.51,58.6a16,16,0,0,1-23.84,17.34l-51.11-31-51,31a16,16,0,0,1-23.84-17.34L66.61,153.8,21.5,114.38a16,16,0,0,1,9.11-28.06l59.46-5.15,23.21-55.36a15.95,15.95,0,0,1,29.44,0h0L166,81.17l59.44,5.15a16,16,0,0,1,9.11,28.06Z"></path>
+</svg>
+</div>
+<p class="text-[var(--text-secondary)] leading-relaxed">"The products exceeded my expectations. The attention to detail and craftsmanship are impressive. Will be a returning customer."</p>
+</div>
+</div>
+</section>
+</main>
+<footer class="border-t border-gray-800 mt-12 py-10 bg-[var(--surface-color)]">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-[var(--text-secondary)]">
+<div class="flex flex-wrap items-center justify-center gap-6 mb-6">
+<a class="hover:text-[var(--primary-color)] transition-colors" href="#">About</a>
+<a class="hover:text-[var(--primary-color)] transition-colors" href="#">Contact</a>
+<a class="hover:text-[var(--primary-color)] transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-[var(--primary-color)] transition-colors" href="#">Terms of Service</a>
+</div>
+<div class="flex justify-center gap-6 mb-6">
+<a class="icon-button" href="#">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+</svg>
+</a>
+<a class="icon-button" href="#">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<rect height="20" rx="5" ry="5" width="20" x="2" y="2"></rect>
+<path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+<line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+</svg>
+</a>
+<a class="icon-button" href="#">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+</svg>
+</a>
+</div>
+<p>© 2024 F e-commerce. All rights reserved.</p>
+</div>
+</footer>
+</div>
+</div>
+
+</body></html>

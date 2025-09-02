@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Spline+Sans:wght@400;500;700;800" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<title>F e-commerce - Products</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+        :root {
+            --primary-color: #38e07b;
+            --secondary-color: #28a058;
+            --background-color: #111111;
+            --surface-color: #1a1a1a;
+            --text-primary: #e0e0e0;
+            --text-secondary: #a0a0a0;
+            --accent-color: #4ade80;
+        }
+        body {
+            font-family: 'Spline Sans', sans-serif;
+            background-color: var(--background-color);
+            color: var(--text-primary);
+        }
+        .icon-button {
+            @apply text-[var(--text-secondary)] hover:text-[var(--primary-color)] transition-colors duration-200 ease-in-out p-2 rounded-full;
+        }
+        .card {
+            @apply bg-[var(--surface-color)] border border-gray-800 rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-1 transition-all duration-300;
+        }
+        .gradient-bg {
+            background-image: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+        }
+        .price-slider::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 16px;
+            height: 16px;
+            background: var(--primary-color);
+            cursor: pointer;
+            border-radius: 50%;
+        }
+        .price-slider::-moz-range-thumb {
+            width: 16px;
+            height: 16px;
+            background: var(--primary-color);
+            cursor: pointer;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body class="bg-[var(--background-color)] text-[var(--text-primary)]">
+<div class="relative flex size-full min-h-screen flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="sticky top-0 z-50 bg-[var(--background-color)]/80 backdrop-blur-sm">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-800 py-4">
+<div class="flex items-center gap-4">
+<div class="size-8 text-[var(--primary-color)]">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M39.475 21.6262C40.358 21.4363 40.6863 21.5589 40.7581 21.5934C40.7876 21.655 40.8547 21.857 40.8082 22.3336C40.7408 23.0255 40.4502 24.0046 39.8572 25.2301C38.6799 27.6631 36.5085 30.6631 33.5858 33.5858C30.6631 36.5085 27.6632 38.6799 25.2301 39.8572C24.0046 40.4502 23.0255 40.7407 22.3336 40.8082C21.8571 40.8547 21.6551 40.7875 21.5934 40.7581C21.5589 40.6863 21.4363 40.358 21.6262 39.475C21.8562 38.4054 22.4689 36.9657 23.5038 35.2817C24.7575 33.2417 26.5497 30.9744 28.7621 28.762C30.9744 26.5497 33.2417 24.7574 35.2817 23.5037C36.9657 22.4689 38.4054 21.8562 39.475 21.6262ZM4.41189 29.2403L18.7597 43.5881C19.8813 44.7097 21.4027 44.9179 22.7217 44.7893C24.0585 44.659 25.5148 44.1631 26.9723 43.4579C29.9052 42.0387 33.2618 39.5667 36.4142 36.4142C39.5667 33.2618 42.0387 29.9052 43.4579 26.9723C44.1631 25.5148 44.659 24.0585 44.7893 22.7217C44.9179 21.4027 44.7097 19.8813 43.5881 18.7597L29.2403 4.41187C27.8527 3.02428 25.8765 3.02573 24.2861 3.36776C22.6081 3.72863 20.7334 4.58419 18.8396 5.74801C16.4978 7.18716 13.9881 9.18353 11.5858 11.5858C9.18354 13.988 7.18717 16.4978 5.74802 18.8396C4.58421 20.7334 3.72865 22.6081 3.36778 24.2861C3.02574 25.8765 3.02429 27.8527 4.41189 29.2403Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-2xl font-bold">F e-commerce</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8 text-sm font-medium">
+<a class="text-[var(--text-primary)] hover:text-[var(--primary-color)] transition-colors duration-200" href="#">Home</a>
+<a class="text-[var(--primary-color)] font-bold" href="#">Products</a>
+<a class="text-[var(--text-primary)] hover:text-[var(--primary-color)] transition-colors duration-200" href="#">About</a>
+<a class="text-[var(--text-primary)] hover:text-[var(--primary-color)] transition-colors duration-200" href="#">Contact</a>
+</nav>
+<div class="flex items-center gap-2">
+<button class="icon-button bg-gray-800 hidden sm:block">
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"></path>
+</svg>
+</button>
+<button class="icon-button bg-gray-800 hidden sm:block">
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M230.92,212c-15.23-26.33-38.7-45.21-66.09-54.16a72,72,0,1,0-73.66,0C63.78,166.78,40.31,185.66,25.08,212a8,8,0,1,0,13.85,8c18.84-32.56,52.14-52,89.07-52s70.23,19.44,89.07,52a8,8,0,1,0,13.85-8ZM72,96a56,56,0,1,1,56,56A56.06,56.06,0,0,1,72,96Z"></path>
+</svg>
+</button>
+<button class="icon-button bg-gray-800">
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,160H40V56H216V200ZM176,88a48,48,0,0,1-96,0,8,8,0,0,1,16,0,32,32,0,0,0,64,0,8,8,0,0,1,16,0Z"></path>
+</svg>
+</button>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+<a class="block mb-12 gradient-bg rounded-2xl p-8 text-center text-black group hover:shadow-2xl hover:-translate-y-1 transition-all duration-300" href="#">
+<div class="flex items-center justify-center gap-4">
+<div class="relative">
+<span class="absolute -top-1 -right-1 flex h-4 w-4">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-400 opacity-75"></span>
+<span class="relative inline-flex rounded-full h-4 w-4 bg-red-500 border-2 border-black"></span>
+</span>
+<svg class="text-black" fill="none" height="48" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="48" xmlns="http://www.w3.org/2000/svg">
+<path d="M16 12.37A4 4 0 1 1 12.37 8a4 4 0 0 1 3.63 4.37z"></path>
+<path d="M17.5 6.5h.01"></path>
+<path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"></path>
+</svg>
+</div>
+<div>
+<h2 class="text-3xl font-bold">LIVE Shopping Now!</h2>
+<p class="text-lg font-medium mt-1">Join our live stream for exclusive deals.</p>
+</div>
+</div>
+</a>
+<div class="flex flex-col lg:flex-row gap-12">
+<aside class="lg:w-1/4">
+<div class="sticky top-28">
+<h3 class="text-xl font-bold mb-6 text-[var(--text-primary)]">Filters</h3>
+<div class="space-y-8">
+<div>
+<h4 class="font-semibold mb-4 text-[var(--text-secondary)]">Categories</h4>
+<div class="flex flex-col gap-2">
+<button class="text-left w-full px-4 py-2 text-sm font-medium text-black rounded-lg gradient-bg transition-all duration-300">All Products</button>
+<button class="text-left w-full px-4 py-2 text-sm font-medium text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:bg-gray-800 rounded-lg transition-all duration-300">Fashion</button>
+<button class="text-left w-full px-4 py-2 text-sm font-medium text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:bg-gray-800 rounded-lg transition-all duration-300">Electronics</button>
+<button class="text-left w-full px-4 py-2 text-sm font-medium text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:bg-gray-800 rounded-lg transition-all duration-300">Home Goods</button>
+<button class="text-left w-full px-4 py-2 text-sm font-medium text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:bg-gray-800 rounded-lg transition-all duration-300">Accessories</button>
+<button class="text-left w-full px-4 py-2 text-sm font-medium text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:bg-gray-800 rounded-lg transition-all duration-300">Beauty</button>
+</div>
+</div>
+<div>
+<h4 class="font-semibold mb-4 text-[var(--text-secondary)]">Price Range</h4>
+<div class="p-4 bg-[var(--surface-color)] border border-gray-800 rounded-xl">
+<input class="w-full h-2 bg-gray-700 rounded-lg appearance-none cursor-pointer price-slider" max="500" min="0" type="range" value="250"/>
+<div class="flex justify-between text-sm text-[var(--text-secondary)] mt-2">
+<span>$0</span>
+<span>$500+</span>
+</div>
+<p class="text-center mt-2 text-[var(--text-primary)] font-medium">Up to $250</p>
+</div>
+</div>
+</div>
+</div>
+</aside>
+<section class="lg:w-3/4 grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-8">
+<div class="card overflow-hidden group">
+<div class="relative w-full aspect-square overflow-hidden">
+<img alt="Modern Wristwatch" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDayNwmhYdqWUw63zWSpfOdKDoPnRJW9qjVn6NPAKxEKfKJsZL1TlqJejPBwRIthkxAwa-AAhqS7sNlycYkYmheH0RZ1IqsWRrxONulUT2ShUP7ZvEaFfaG3h2oHZJ6n91nMXybAvemsBKfc9AVdIc_VJcciqRivR_UOdMWK-fR76JZxEG0ARrIn7w59UgOtKD1vc8TBNQdgYtTusvUqYWqxupAxb5zOPYAURDh4MHl7s8nIzjfSPt9JYNfja3-wFpjECYxFV_zHCQ"/>
+</div>
+<div class="p-4 flex flex-col">
+<h3 class="text-lg font-bold text-[var(--text-primary)]">Modern Wristwatch</h3>
+<p class="text-sm text-[var(--text-secondary)] mt-1 flex-grow">Sleek design meets timeless functionality.</p>
+<div class="flex items-center justify-between mt-4">
+<p class="text-xl font-bold text-[var(--accent-color)]">$249.99</p>
+<button class="gradient-bg text-black font-bold text-sm px-4 py-2 rounded-lg hover:opacity-90 transition-opacity">Buy Now</button>
+</div>
+</div>
+</div>
+<div class="card overflow-hidden group">
+<div class="relative w-full aspect-square overflow-hidden">
+<img alt="Wireless Headphones" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOYJzAG_GsDuufhDzwRAA13ESZVAef3z6kPZbdZxIXkvOxZ4ilpXJG2B5UK3WQVuuZQJP348NrPOgZose1SUPzohih5ctq2waK9ypoy47yMtdNw4Y5xvLj0K_btC4FC47zmDpooAUr3oerGZBHErc5zfHq1UrYikO6Xi2rv11IAoUO0DvnleYm0UBMZ4CsIT3xswQhe-YuqdBUmi-R4m9YqqS0GmlGWjpwk2HzLEIMPr37NudxIdf8mzoC0a_KYOG_hMuMYJgc76c"/>
+</div>
+<div class="p-4 flex flex-col">
+<h3 class="text-lg font-bold text-[var(--text-primary)]">Wireless Headphones</h3>
+<p class="text-sm text-[var(--text-secondary)] mt-1 flex-grow">Immersive audio experience on the go.</p>
+<div class="flex items-center justify-between mt-4">
+<p class="text-xl font-bold text-[var(--accent-color)]">$179.00</p>
+<button class="gradient-bg text-black font-bold text-sm px-4 py-2 rounded-lg hover:opacity-90 transition-opacity">Buy Now</button>
+</div>
+</div>
+</div>
+<div class="card overflow-hidden group">
+<div class="relative w-full aspect-square overflow-hidden">
+<img alt="Leather Backpack" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyMg5xghkDbcU3CI_5xXg30xy0gO2CkX8OB8ZVqO99KRwwiNNRYfrBtV9C1ioHcV66IknJrJnAMSJYF_whjWbiJ2X0uVaeRl1ypuJosuGVkETNP0AYbMgN1nM-c3BKyAkMZjRHbcgTTBVc_wHk3x5fc24jaBld0nawsUBzCuiYE7CZ5hWGteQagW-UFnLw4WMZoMhqYez2JxZOnSamaMIuOqvpq-0KExt8Tb8_BGFmRPqYvXob8KKhwydAfqgo_A_7oIwu3ZKu9J8"/>
+</div>
+<div class="p-4 flex flex-col">
+<h3 class="text-lg font-bold text-[var(--text-primary)]">Leather Backpack</h3>
+<p class="text-sm text-[var(--text-secondary)] mt-1 flex-grow">Stylish and durable for daily adventures.</p>
+<div class="flex items-center justify-between mt-4">
+<p class="text-xl font-bold text-[var(--accent-color)]">$129.50</p>
+<button class="gradient-bg text-black font-bold text-sm px-4 py-2 rounded-lg hover:opacity-90 transition-opacity">Buy Now</button>
+</div>
+</div>
+</div>
+<div class="card overflow-hidden group">
+<div class="relative w-full aspect-square overflow-hidden">
+<img alt="Smart Speaker" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkL7WW7kHOCHtVFrFjnkhdnwOwbfEt88t47pdQh_v6hhsd2pFYiSy7yxXxUdqlYkd8R1A4tIaMxBHrubp1SvE1SMAdoRX39yeUZHRnETyw5RPBeE1C4B-gBglpEGJPBmvADlM8HVVynNg1fik9pWOl0JuDStGLhIMmRb_fwM5uhZ9xB54FavVltauHzrQdTZ1wzR_KX4fYLy9vRR_QhP-PJe0T7PTjd353mcGKvhx0UPkLLJNcjkKleIBvkw8DwDVA8CTfRhwedEM"/>
+</div>
+<div class="p-4 flex flex-col">
+<h3 class="text-lg font-bold text-[var(--text-primary)]">Smart Speaker</h3>
+<p class="text-sm text-[var(--text-secondary)] mt-1 flex-grow">Your personal assistant with rich sound.</p>
+<div class="flex items-center justify-between mt-4">
+<p class="text-xl font-bold text-[var(--accent-color)]">$99.99</p>
+<button class="gradient-bg text-black font-bold text-sm px-4 py-2 rounded-lg hover:opacity-90 transition-opacity">Buy Now</button>
+</div>
+</div>
+</div>
+<div class="card overflow-hidden group">
+<div class="relative w-full aspect-square overflow-hidden">
+<img alt="Ceramic Mug Set" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuACLZMdYgfrI2oEWsUkAJHRt0FAhHywp771eaqchKl6q5pJF7XfiGjN60zKOb8OTTchzdvo2OPr44DuuyAQ4mj7foUIilZ6e91aN4r6odJF-KEUL2OCDvvoRA4_Q8AVlC51isyJfV17xWc2tm45KSFCauVcLJdaUZI2bQDtfHXw4WkOuWEinkUX4bkDqYId7_qit56kUFhAswOGpdUQPvcNVqR1lmqPBg925rJgOBj4jzDpqvC3AubYHdNXyS2FB-GIcbVjGDtYIjo"/>
+</div>
+<div class="p-4 flex flex-col">
+<h3 class="text-lg font-bold text-[var(--text-primary)]">Ceramic Mug Set</h3>
+<p class="text-sm text-[var(--text-secondary)] mt-1 flex-grow">Perfect for your morning coffee ritual.</p>
+<div class="flex items-center justify-between mt-4">
+<p class="text-xl font-bold text-[var(--accent-color)]">$45.00</p>
+<button class="gradient-bg text-black font-bold text-sm px-4 py-2 rounded-lg hover:opacity-90 transition-opacity">Buy Now</button>
+</div>
+</div>
+</div>
+<div class="card overflow-hidden group">
+<div class="relative w-full aspect-square overflow-hidden">
+<img alt="Designer Sunglasses" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmfD-vXOP8qMD4V_h8Oap8NYb7NofbA41pKATKJ5YZI2TH8YFf1BOx99-hU5uT9KBJbW5CZbs3Hf3ohHEYZZSzn2z5sHoYaWzkQz9Z-kIThCZolGbWU06ja_5rWOTVDT1gLrFJITXfGYK3owtTshWN4h-Nuxzhy8Ma64rXR1w0ZLcmCzPoFjHB1payD3pvv9f0p8sEd_y5B-60vsqYH1OdzYLZiRZF5s6hLMZJIXdXuL35jlciCNKlKzbIIe6nQmqAhSeqOkUnVKY"/>
+</div>
+<div class="p-4 flex flex-col">
+<h3 class="text-lg font-bold text-[var(--text-primary)]">Designer Sunglasses</h3>
+<p class="text-sm text-[var(--text-secondary)] mt-1 flex-grow">Iconic shades for a bold statement.</p>
+<div class="flex items-center justify-between mt-4">
+<p class="text-xl font-bold text-[var(--accent-color)]">$199.99</p>
+<button class="gradient-bg text-black font-bold text-sm px-4 py-2 rounded-lg hover:opacity-90 transition-opacity">Buy Now</button>
+</div>
+</div>
+</div>
+<div class="card overflow-hidden group">
+<div class="relative w-full aspect-square overflow-hidden">
+<img alt="Minimalist Desk Lamp" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhlKO0ENc-aH3jcG3QiYVGJdFKDspS9XCqW-a8m-2GxYoyOcQZOkA_y-u8uwVury_a56VOuPw6l4ThoK2gaw6TTb-_fm8dzt69b2p0Fs_oWzETm3JPHDcPAIBlRzXk_dLDxorPHXKFxiyn_BD_W8NMiBmQIfx-23raDHMfDpvPT3fwvGmDnZrJbuE_UO1olnKwzVcypuj12eka775h8xy4SSyig6Gcp-ecFHxQ8i36aZaQV9KtjeEwYYevTRHAdknTS5zVuqgpkYk"/>
+</div>
+<div class="p-4 flex flex-col">
+<h3 class="text-lg font-bold text-[var(--text-primary)]">Minimalist Desk Lamp</h3>
+<p class="text-sm text-[var(--text-secondary)] mt-1 flex-grow">Brighten your workspace with style.</p>
+<div class="flex items-center justify-between mt-4">
+<p class="text-xl font-bold text-[var(--accent-color)]">$89.99</p>
+<button class="gradient-bg text-black font-bold text-sm px-4 py-2 rounded-lg hover:opacity-90 transition-opacity">Buy Now</button>
+</div>
+</div>
+</div>
+<div class="card overflow-hidden group">
+<div class="relative w-full aspect-square overflow-hidden">
+<img alt="Canvas Sneakers" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAObb8CcfK3GFyG1aJ6XgJttwS--QZoB3pK0nzgZPwvPDO0XoguIMKkj0kcycOwm-t1b-uUKUF3KEH3_JMKZXIjJZ9oiIJO_GE0SUcC5FZFpsy7gMvBjsjuEeBgxYC5zcoAxuisqJ58n43YWpwHFbuGVh2T2jlJyFi0WjK3zCvD8Dqrl5ogf06kHF_SZc1VU_ZMMhc1lZ5yTk_8mliVQakC50C3qFilI4U3NMcCFswIieYrKXJofGrXp3OgLpLbKdP1D0rF0SDUyuo"/>
+</div>
+<div class="p-4 flex flex-col">
+<h3 class="text-lg font-bold text-[var(--text-primary)]">Canvas Sneakers</h3>
+<p class="text-sm text-[var(--text-secondary)] mt-1 flex-grow">Classic comfort for everyday wear.</p>
+<div class="flex items-center justify-between mt-4">
+<p class="text-xl font-bold text-[var(--accent-color)]">$75.00</p>
+<button class="gradient-bg text-black font-bold text-sm px-4 py-2 rounded-lg hover:opacity-90 transition-opacity">Buy Now</button>
+</div>
+</div>
+</div>
+<div class="card overflow-hidden group">
+<div class="relative w-full aspect-square overflow-hidden">
+<img alt="Organic Cotton T-Shirt" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB235lX7G5I65dFfL6o-s6y3f3A7N4lV1z6O1z2V1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1z1N1-"/>
+</div>
+<div class="p-4 flex flex-col">
+<h3 class="text-lg font-bold text-[var(--text-primary)]">Organic Cotton T-Shirt</h3>
+<p class="text-sm text-[var(--text-secondary)] mt-1 flex-grow">Soft, breathable, and eco-friendly.</p>
+<div class="flex items-center justify-between mt-4">
+<p class="text-xl font-bold text-[var(--accent-color)]">$25.00</p>
+<button class="gradient-bg text-black font-bold text-sm px-4 py-2 rounded-lg hover:opacity-90 transition-opacity">Buy Now</button>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+</main>
+<footer class="border-t border-gray-800 mt-12 py-10 bg-[var(--surface-color)]">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-[var(--text-secondary)]">
+<div class="flex flex-wrap items-center justify-center gap-6 mb-6">
+<a class="hover:text-[var(--primary-color)] transition-colors" href="#">About</a>
+<a class="hover:text-[var(--primary-color)] transition-colors" href="#">Contact</a>
+<a class="hover:text-[var(--primary-color)] transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-[var(--primary-color)] transition-colors" href="#">Terms of Service</a>
+</div>
+<div class="flex justify-center gap-6 mb-6">
+<a class="icon-button" href="#">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+</svg>
+</a>
+<a class="icon-button" href="#">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<rect height="20" rx="5" ry="5" width="20" x="2" y="2"></rect>
+<path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+<line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+</svg>
+</a>
+<a class="icon-button" href="#">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+</svg>
+</a>
+</div>
+<p>© 2024 F e-commerce. All rights reserved.</p>
+</div>
+</footer>
+</div>
+</div>
+
+</body></html>

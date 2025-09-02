@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Spline+Sans:wght@400;500;700;800" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<title>F e-commerce Live Presenter</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+    :root {
+      --primary-color: #38e07b;
+      --secondary-color: #28a058;
+      --background-color: #111111;
+      --surface-color: #1a1a1a;
+      --text-primary: #e0e0e0;
+      --text-secondary: #a0a0a0;
+      --accent-color: #4ade80;
+    }
+    body {
+      font-family: 'Spline Sans', sans-serif;
+      background-color: var(--background-color);
+      color: var(--text-primary);
+    }
+    .icon-button {
+      @apply text-[var(--text-secondary)] hover:text-[var(--primary-color)] transition-colors duration-200 ease-in-out p-3 rounded-full bg-[var(--surface-color)] border border-gray-800;
+    }
+    .gradient-bg {
+      background-image: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    }
+    .card {
+      @apply bg-[var(--surface-color)] border border-gray-800 rounded-2xl shadow-lg;
+    }
+    .live-indicator::before {
+        content: '';
+        @apply w-2 h-2 rounded-full bg-red-500 inline-block mr-2;
+        animation: pulse 1.5s infinite;
+    }
+    @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.5; }
+    }
+  </style>
+</head>
+<body class="bg-[var(--background-color)] text-[var(--text-primary)]">
+<div class="relative flex size-full min-h-screen flex-col group/design-root overflow-hidden">
+<div class="flex h-screen w-full">
+<main class="flex-1 flex flex-col p-4 gap-4">
+<div class="relative flex-1 rounded-2xl overflow-hidden bg-black flex items-center justify-center">
+<img alt="Woman Presenter's Video Feed" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmfD-vXOP8qMD4V_h8Oap8NYb7NofbA41pKATKJ5YZI2TH8YFf1BOx99-hU5uT9KBJbW5CZbs3Hf3ohHEYZZSzn2z5sHoYaWzkQz9Z-kIThCZolGbWU06ja_5rWOTVDT1gLrFJITXfGYK3owtTshWN4h-Nuxzhy8Ma64rXR1w0ZLcmCzPoFjHB1payD3pvv9f0p8sEd_y5B-60vsqYH1OdzYLZiRZF5s6hLMZJIXdXuL35jlciCNKlKzbIIe6nQmqAhSeqOkUnVKY"/>
+<div class="absolute top-4 left-4 flex items-center gap-4">
+<span class="bg-red-600 text-white text-sm font-bold px-3 py-1 rounded-full flex items-center live-indicator">LIVE</span>
+<div class="bg-black/50 text-white text-sm px-3 py-1 rounded-full flex items-center gap-2">
+<svg class="h-4 w-4" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path clip-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" fill-rule="evenodd"></path></svg>
+<span>1.2K</span>
+</div>
+</div>
+<div class="absolute bottom-24 right-4 card p-4 w-72">
+<div class="flex items-start gap-4">
+<img alt="Urban Backpack" class="w-20 h-20 object-cover rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyMg5xghkDbcU3CI_5xXg30xy0gO2CkX8OB8ZVqO99KRwwiNNRYfrBtV9C1ioHcV66IknJrJnAMSJYF_whjWbiJ2X0uVaeRl1ypuJosuGVkETNP0AYbMgN1nM-c3BKyAkMZjRHbcgTTBVc_wHk3x5fc24jaBld0nawsUBzCuiYE7CZ5hWGteQagW-UFnLw4WMZoMhqYez2JxZOnSamaMIuOqvpq-0KExt8Tb8_BGFmRPqYvXob8KKhwydAfqgo_A_7oIwu3ZKu9J8"/>
+<div class="flex-1">
+<h4 class="font-bold text-base">Urban Backpack</h4>
+<p class="text-sm text-[var(--text-secondary)] mt-1">Carry your essentials with ease and style.</p>
+<p class="text-lg font-bold text-[var(--primary-color)] mt-2">$79.99</p>
+</div>
+</div>
+<button class="w-full mt-4 gradient-bg text-white font-bold py-2 rounded-lg hover:opacity-90 transition-opacity">
+                    Buy Now
+                </button>
+</div>
+<div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex items-center gap-4">
+<button class="icon-button">
+<svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</button>
+<button class="icon-button">
+<svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M15 10l4.55a2 2 0 01.99 1.68V17a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h9.32a2 2 0 011.68.99L15 10zM15 10H5m10 0v-1m-4 1v-4" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</button>
+<button class="icon-button text-red-500">
+<svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.364 18.364A9 9 0 005.636 5.636m12.728 12.728A9 9 0 015.636 5.636m12.728 12.728L5.636 5.636" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</button>
+</div>
+</div>
+<div class="flex items-center justify-between card p-4">
+<h2 class="text-xl font-bold">Live Stream Controls</h2>
+<div class="flex items-center gap-4">
+<button class="gradient-bg text-white px-6 py-2 rounded-full hover:opacity-90 transition-opacity duration-200 ease-in-out font-bold">
+              Go Live
+            </button>
+<button class="bg-red-600 text-white px-6 py-2 rounded-full hover:bg-red-700 transition-colors duration-200 ease-in-out font-bold">
+              End Stream
+            </button>
+</div>
+</div>
+</main>
+<aside class="w-96 flex flex-col gap-4 p-4 pl-0">
+<div class="card flex-1 flex flex-col">
+<div class="p-4 border-b border-gray-800">
+<h3 class="font-bold text-lg">Live Chat</h3>
+</div>
+<div class="flex-1 p-4 space-y-4 overflow-y-auto">
+<div class="flex gap-3">
+<img alt="Avatar" class="w-8 h-8 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmfD-vXOP8qMD4V_h8Oap8NYb7NofbA41pKATKJ5YZI2TH8YFf1BOx99-hU5uT9KBJbW5CZbs3Hf3ohHEYZZSzn2z5sHoYaWzkQz9Z-kIThCZolGbWU06ja_5rWOTVDT1gLrFJITXfGYK3owtTshWN4h-Nuxzhy8Ma64rXR1w0ZLcmCzPoFjHB1payD3pvv9f0p8sEd_y5B-60vsqYH1OdzYLZiRZF5s6hLMZJIXdXuL35jlciCNKlKzbIIe6nQmqAhSeqOkUnVKY"/>
+<div>
+<p class="text-sm font-bold">Sophia Clark</p>
+<p class="text-sm text-[var(--text-secondary)]">This looks amazing! 😍</p>
+</div>
+</div>
+<div class="flex gap-3">
+<img alt="Avatar" class="w-8 h-8 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhlKO0ENc-aH3jcG3QiYVGJdFKDspS9XCqW-a8m-2GxYoyOcQZOkA_y-u8uwVury_a56VOuPw6l4ThoK2gaw6TTb-_fm8dzt69b2p0Fs_oWzETm3JPHDcPAIBlRzXk_dLDxorPHXKFxiyn_BD_W8NMiBmQIfx-23raDHMfDpvPT3fwvGmDnZrJbuE_UO1olnKwzVcypuj12eka775h8xy4SSyig6Gcp-ecFHxQ8i36aZaQV9KtjeEwYYevTRHAdknTS5zVuqgpkYk"/>
+<div>
+<p class="text-sm font-bold">Ethan Bennett</p>
+<p class="text-sm text-[var(--text-secondary)]">What's the price on that backpack?</p>
+</div>
+</div>
+<div class="flex gap-3">
+<img alt="Avatar" class="w-8 h-8 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAObb8CcfK3GFyG1aJ6XgJttwS--QZoB3pK0nzgZPwvPDO0XoguIMKkj0kcycOwm-t1b-uUKUF3KEH3_JMKZXIjJZ9oiIJO_GE0SUcC5FZFpsy7gMvBjsjuEeBgxYC5zcoAxuisqJ58n43YWpwHFbuGVh2T2jlJyFi0WjK3zCvD8Dqrl5ogf06kHF_SZc1VU_ZMMhc1lZ5yTk_8mliVQakC50C3qFilI4U3NMcCFswIieYrKXJofGrXp3OgLpLbKdP1D0rF0SDUyuo"/>
+<div>
+<p class="text-sm font-bold">Olivia Hayes</p>
+<p class="text-sm text-[var(--text-secondary)]">I just bought one! So excited. 🔥</p>
+</div>
+</div>
+<div class="flex gap-3">
+<img alt="Avatar" class="w-8 h-8 rounded-full" src="https://lh3.googleusercontent.com/a/ACg8ocJ_9-s0r_7bQ5yQ4U2X1A8P5Xz_X8kY8Z-8A8f7z_j_Q=s96-c"/>
+<div>
+<p class="text-sm font-bold">Liam Carter</p>
+<p class="text-sm text-[var(--text-secondary)]">Can you show the inside of the bag?</p>
+</div>
+</div>
+</div>
+<div class="p-4 border-t border-gray-800">
+<div class="relative">
+<input class="w-full bg-gray-800 border-gray-700 rounded-full py-2 pl-4 pr-10 focus:ring-2 focus:ring-[var(--primary-color)] focus:border-[var(--primary-color)] transition-colors duration-200" placeholder="Send a message..." type="text"/>
+<button class="absolute right-3 top-1/2 -translate-y-1/2 text-[var(--text-secondary)] hover:text-[var(--primary-color)]">
+<svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+<path d="M10.894 2.553a1 1 0 00-1.788 0l-7 14a1 1 0 001.169 1.409l5-1.429A1 1 0 009 15.571V11a1 1 0 112 0v4.571a1 1 0 00.725.962l5 1.428a1 1 0 001.17-1.408l-7-14z"></path>
+</svg>
+</button>
+</div>
+</div>
+</div>
+<div class="card">
+<div class="p-4 border-b border-gray-800">
+<h3 class="font-bold text-lg">Featured Products</h3>
+</div>
+<div class="p-4 space-y-4">
+<div class="flex items-start gap-4">
+<img alt="Urban Backpack" class="w-20 h-20 object-cover rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyMg5xghkDbcU3CI_5xXg30xy0gO2CkX8OB8ZVqO99KRwwiNNRYfrBtV9C1ioHcV66IknJrJnAMSJYF_whjWbiJ2X0uVaeRl1ypuJosuGVkETNP0AYbMgN1nM-c3BKyAkMZjRHbcgTTBVc_wHk3x5fc24jaBld0nawsUBzCuiYE7CZ5hWGteQagW-UFnLw4WMZoMhqYez2JxZOnSamaMIuOqvpq-0KExt8Tb8_BGFmRPqYvXob8KKhwydAfqgo_A_7oIwu3ZKu9J8"/>
+<div class="flex-1">
+<h4 class="font-bold">Urban Backpack</h4>
+<p class="text-sm text-[var(--text-secondary)] mt-1">$79.99</p>
+</div>
+<button class="text-xs bg-gray-700 hover:bg-gray-600 text-white font-bold py-1 px-3 rounded-full transition-colors">
+                            Pin
+                        </button>
+</div>
+</div>
+</div>
+</aside>
+</div>
+</div>
+
+</body></html>
